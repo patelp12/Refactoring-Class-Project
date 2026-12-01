@@ -171,7 +171,7 @@ public class TheDungeon
                         break;
 
                     case USE_POTION:
-                        if (player.health() > player.FULL_HEALTH - player.POTION_HEALING)
+                        if (player.health() > Player.FULL_HEALTH - Player.POTION_HEALING)
                         {
                             System.out.println("\nYou are healthy, and do not need a potion.");
                             TheDungeon.delay();
