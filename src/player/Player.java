@@ -43,7 +43,6 @@ public class Player
 
     /* instance fields */
     private Armour armour;
-    private int attackDamage;
     private int enemiesKilled;
     private boolean hasArmour;
     private boolean hasSword;
