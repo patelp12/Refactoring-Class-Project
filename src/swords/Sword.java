@@ -10,7 +10,7 @@ public abstract class Sword
 {
 
     /* instance fields */
-    private int damageIncrease;
+    private int damageIncrease = 0;
     private int hitpoints;
     private String name;
 

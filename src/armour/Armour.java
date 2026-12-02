@@ -12,7 +12,7 @@ public abstract class Armour
     /* instance fields */
     private String name;
     private int hitpoints;
-    private int damageBlocked;
+    private int damageBlocked = 0;
 
     /**
      * Returns the damageBlocked of this armour.
