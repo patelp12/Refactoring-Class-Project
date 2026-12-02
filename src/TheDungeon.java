@@ -74,37 +74,7 @@ public class TheDungeon
         boolean running = true;
         boolean ranAway = false;
 
-        // Game introduction
-        clear();
-        System.out.println("\fWelcome to the dungeon.");
-
-        System.out.print("Would you like to load your previous game? ");
-        String loadGameState = SCANNER.nextLine();
-
-        if (CONFIRMATION.isConfirmation(loadGameState))
-        {
-            System.out.print("\nWhat is your name? ");
-            String name = SCANNER.nextLine();
-
-            /* Trim whitespace of the name. */
-            name = name.replaceAll("\\s+","");
-            player.setName(name);
-
-            /* Search for the user's name in the database */
-            try
-            {
-                State.loadState(player);
-            }
-            catch (FileNotFoundException exception)
-            {
-                System.out.println("\nYour saved game was not found. Starting a new unsaved game.");
-                delay();
-            } // end of catch(FileNotFoundException exception)
-            catch (IOException exception)
-            {
-                System.out.println("Input from the keyboard could not be read. Please restart the game.");
-            } // end of catch (IOException exception)
-        } // end of if (loadGameState.equalsIgnoreCase("Y"))
+	initializeGame(player);
 
         // Game loop
         while (running)
@@ -269,11 +239,55 @@ public class TheDungeon
 
             if (!ranAway)
             {
-                /* The enemy has died and the player did not run away. This means the player killed the enemy. Reward the player. */
-                player.increaseEnemiesKilled();
+    		rewardPlayer(player, pouch, villain, swordDropChance,
+                	     armourDropChance, healthPotionDropChance);
+            } // end of if(!ranAway)
+        } // end of loop while (running)
+    } // end of main(String[] argument)
 
-                /* Give the player some gold for killing the enemy. */
-                pouch.addCoins(RANDOM.nextInt(MAXIMUM_GOLD_DROP));
+    private static void initializeGame(Player player) 
+    {
+        // Game introduction
+        clear();
+        System.out.println("\fWelcome to the dungeon.");
+
+        System.out.print("Would you like to load your previous game? ");
+        String loadGameState = SCANNER.nextLine();
+
+        if (CONFIRMATION.isConfirmation(loadGameState))
+        {
+            System.out.print("\nWhat is your name? ");
+            String name = SCANNER.nextLine();
+
+            /* Trim whitespace of the name. */
+            name = name.replaceAll("\\s+","");
+            player.setName(name);
+
+            /* Search for the user's name in the database */
+            try
+            {
+                State.loadState(player);
+            }
+            catch (FileNotFoundException exception)
+            {
+                System.out.println("\nYour saved game was not found. Starting a new unsaved game.");
+                delay();
+            } // end of catch(FileNotFoundException exception)
+            catch (IOException exception)
+            {
+                System.out.println("Input from the keyboard could not be read. Please restart the game.");
+            } // end of catch (IOException exception)
+        } // end of if (loadGameState.equalsIgnoreCase("Y"))
+
+    }
+    private static void rewardPlayer(Player player, Pouch pouch,
+                                     Enemy villain, int swordDropChance,
+                                     int armourDropChance, int healthPotionDropChance)
+    { 
+	/* The enemy has died and the player did not run away. This means the player killed the enemy. Reward the player. */
+	player.increaseEnemiesKilled();
+	/* Give the player some gold for killing the enemy. */
+	pouch.addCoins(RANDOM.nextInt(MAXIMUM_GOLD_DROP));
 
                 if (RANDOM.nextInt(100) < swordDropChance)
                 {
@@ -309,10 +323,8 @@ public class TheDungeon
                     System.out.println("\nThe " + villain.getName() + " dropped a health potion.");
                     delay();
                 } // end of else if (RANDOM.nextInt(100) < healthPotionDropChance)
-            } // end of if(!ranAway)
-        } // end of loop while (running)
-    } // end of main(String[] argument)
 
+}
     /**
      * The battle prompt menu of this program.
      */
