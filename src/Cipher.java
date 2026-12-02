@@ -13,25 +13,25 @@ public class Cipher
 
     public static String encrypt(String data)
     {
-        String encrypted = "";
+        StringBuilder encrypted = new StringBuilder();
 
         for (int i = 0; i < data.length(); i++)
         {
-            encrypted += (char) ((int) data.charAt(i) + KEY);
+            encrypted.append((char) ((int) data.charAt(i) + KEY));
         } // end of for (int i = 0; i < data.length; i++)
 
-        return encrypted;
+        return encrypted.toString();
     } // end of method encrypt(String data)
 
     public static String decrypt(String message)
     {
-        String decrypted = "";
+        StringBuilder decrypted = new StringBuilder();
 
         for (int i = 0; i < message.length(); i++)
         {
-            decrypted += (char) ((int) message.charAt(i) - KEY);
+            decrypted.append((char) ((int) message.charAt(i) - KEY));
         } // end of for (int i = 0; i < data.length; i++)
 
-        return decrypted;
+        return decrypted.toString();
     } // end of method encrypt(String data)
 } // end of class Encryption
