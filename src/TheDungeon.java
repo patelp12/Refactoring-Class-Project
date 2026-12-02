@@ -9,6 +9,7 @@ import src.player.Pouch;
 import java.util.Arrays;
 import java.util.List;
 import java.util.Random;
+import java.util.concurrent.ThreadLocalRandom;
 
 import java.io.FileNotFoundException;
 import java.io.IOException;
@@ -132,7 +133,7 @@ public class TheDungeon
             );
 
             try {
-                villain = list.get(new Random().nextInt(list.size())).newInstance();
+                villain = list.get(ThreadLocalRandom.current().nextInt(list.size())).newInstance();
             } catch (Exception e) {
             }
 
