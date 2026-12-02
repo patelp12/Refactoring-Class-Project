@@ -15,10 +15,10 @@ import java.util.InputMismatchException;
 public class Store
 {
     /** The items in the store. */
-    public static final String[] ITEM = {"Sword", "Armour", "Potions"};
+    private static final String[] ITEM = {"Sword", "Armour", "Potions"};
 
     /** The prices of the items in the store. */
-    public static final int[] PRICE = {100, 50, 10};
+    private static final int[] PRICE = {100, 50, 10};
 
     public static void printStore(Player player)
     {

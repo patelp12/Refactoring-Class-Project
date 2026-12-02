@@ -27,7 +27,7 @@ public class Player
     public static final long DELAY = 1000;
 
     /** Random number generator for this player. */
-    public static Random RANDOM = new Random();
+    public static final Random RANDOM = new Random();
 
     /** The amount of HP one potion heals. */
     public static final int POTION_HEALING = 30;

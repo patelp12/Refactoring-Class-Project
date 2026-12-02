@@ -12,7 +12,7 @@ public abstract class Enemy
 {
     /* class fields */
     /** An array of possible enemy types. */
-    public static final String[] ENEMY_NAMES = {
+    private static final String[] ENEMY_NAMES = {
         // TIER 1
         "Bat",
         "Slime",
@@ -32,6 +32,9 @@ public abstract class Enemy
         "Dragon",
         "Giant"
     };
+    public static String[] getEnemyNames() {
+        return ENEMY_NAMES.clone();
+    }
 
     /** The maximum attack damage of this enemy. */
     public static final int TIER1_MAXIMUM_ATTACK_DAMAGE = 2;
