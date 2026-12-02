@@ -62,7 +62,7 @@ public abstract class Enemy
     /**
      * Constructs a new enemy.
      */
-    public Enemy()
+    protected Enemy()
     {
         /* Fetch a random name from the list of enemies. */
         name = ENEMY_NAMES[RANDOM.nextInt(ENEMY_NAMES.length)];
