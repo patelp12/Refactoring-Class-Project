@@ -1,17 +1,29 @@
 package src;
 
-import java.util.Scanner;
-
-import src.enemies.*;
-import src.player.Player;
-import src.player.Pouch;
-
+import java.io.FileNotFoundException;
+import java.io.IOException;
 import java.util.Arrays;
 import java.util.List;
 import java.util.Random;
+import java.util.Scanner;
 
-import java.io.FileNotFoundException;
-import java.io.IOException;
+import src.enemies.Bat;
+import src.enemies.Dragon;
+import src.enemies.Enemy;
+import src.enemies.Ghost;
+import src.enemies.Giant;
+import src.enemies.Goblin;
+import src.enemies.Skeleton;
+import src.enemies.Slime;
+import src.enemies.Snake;
+import src.enemies.Spider;
+import src.enemies.Vampire;
+import src.enemies.Warrior;
+import src.enemies.Werewolf;
+import src.enemies.Witch;
+import src.enemies.Zombie;
+import src.player.Player;
+import src.player.Pouch;
 
 /**
  * A text-based adventure action game.
@@ -25,7 +37,7 @@ public class TheDungeon
     public static final int ATTACK = 1;
 
     /** The delay used for display messages. */
-    public static final long DELAY = 2000;
+    public static final long PAUSE = 2000;
 
     /** The menu option for exiting the game. */
     public static final int EXIT = 5;
@@ -361,10 +373,11 @@ public class TheDungeon
     {
         try
         {
-            Thread.sleep(DELAY);
+            Thread.sleep(PAUSE);
         }
         catch (InterruptedException exception)
         {
+            Thread.currentThread().interrupt();
             clear();
             System.out.println("\fThe game experienced an interrupted exception.");
             System.out.println("The game state was not saved.");

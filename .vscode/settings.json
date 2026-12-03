@@ -5,5 +5,9 @@
   "java.project.referencedLibraries": [
     "lib/**/*.jar"
   ],
-  "java.project.outputPath": "bin"
+  "java.project.outputPath": "bin",
+  "sonarlint.connectedMode.project": {
+    "connectionId": "ketersretek",
+    "projectKey": "ketersretek_jabrefRLSWE"
+  }
 }

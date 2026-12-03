@@ -1,0 +1,47 @@
+Ë
+'src.swords.WoodSword#%field_initializer#
+src\swords\WoodSword.java ("1*Ý
+1
+__unknown_file ([
+Y
+ (%
+src.swords.WoodSword"
+	hitpoints"__id* 
+
+__unknown_file (2
+`
+^
+	 	(#*
+src.swords.WoodSword"
+damageIncrease"__id* 
+
+__unknown_file (2`
+^
+ (' 
+src.swords.WoodSword"
+name"__id**
+
+__unknown_file (
+
+wood sword"
+ (
+implicit returnB
+src.swords.WoodSwordü
+src.swords.WoodSword#<init>()V#
+src\swords\WoodSword.java ("startingBlock*‹
+startingBlock (o
+m
+ (
+%0"'src.swords.WoodSword#%field_initializer*4
+
+__unknown_file (
+src.swords.WoodSwordb
+`
+ (
+%1"src.swords.Sword#<init>()V*4
+
+__unknown_file (
+src.swords.WoodSword"
+ (
+implicit returnB
+src.swords.WoodSword

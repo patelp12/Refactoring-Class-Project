@@ -1,0 +1,161 @@
+
+1.0%ketersretek_Refactoring-Class-ProjectJavaFrontend*java2.BË
+
+src/swords/GoldSword.java2
+	
+type3
+	
+MAIN4
+
+package6
+
+
+src.swords7
+
+src.swords.GoldSword9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(3:1)-(12:2)14
+
+simple-name15
+
+	GoldSword16
+
+src.swords.Sword18
+
+unknown19
+
+extends20
+
+
+uses21
+$
+src.swords.GoldSword.hitpoints23
+
+field24
+
+private25
+
+(6:5)-(6:32)26
+
+	hitpoints27
+)
+#src.swords.GoldSword.damageIncrease29
+
+(9:5)-(9:37)30
+
+damageIncrease31
+
+src.swords.GoldSword.name33
+
+(11:5)-(11:40)34
+
+
+name35
+
+java.lang.String37
+
+is type38J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jÞ
+G
+8B
+8910 *
+1 (:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+17
+171819
+M
+22G
+222324 *
+1 (28:5B$
+
+
+11
+25
+
+
+13
+26
+
+
+15
+27
+M
+28G
+282924 *
+1	 	(28:5B$
+
+
+11
+25
+
+
+13
+30
+
+
+15
+31
+M
+32G
+323324 *
+1 (28:5B$
+
+
+11
+25
+
+
+13
+34
+
+
+15
+35
+
+36
+363719r…
+
+81720*
+1  (%
+
+81721*
+1  (%
+
+323638*
+1 (
+
+323621*
+1 (
+
+323621*
+1 (

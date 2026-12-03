@@ -2,13 +2,10 @@ package src.player;
 
 import java.util.Random;
 
-import src.swords.SWORD_TYPE;
-import src.swords.Sword;
-import src.swords.SwordFactory;
-
-import src.armour.ARMOUR_TYPE;
 import src.armour.Armour;
 import src.armour.ArmourFactory;
+import src.swords.Sword;
+import src.swords.SwordFactory;
 
 /**
  * The main character in this game.
@@ -237,6 +234,7 @@ public class Player
                 }
                 catch (InterruptedException exception)
                 {
+                    Thread.currentThread().interrupt();
                     System.out.println("The game experienced an interrupted exception.");
                     System.out.println("The game data could not be saved.");
                     System.out.println("Please restart the game.");
@@ -280,6 +278,7 @@ public class Player
                 }
                 catch (InterruptedException exception)
                 {
+                    Thread.currentThread().interrupt();
                     System.out.println("The game experienced an interrupted exception.");
                     System.out.println("The game data could not be saved.");
                     System.out.println("Please restart the game.");

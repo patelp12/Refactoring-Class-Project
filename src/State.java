@@ -43,7 +43,11 @@ public class State
             File userData = new File("users/" + player.getName() + ".txt");
 
             /* Create the parent directories if they do not exist. */
-            userData.getParentFile().mkdirs();
+            File parentDirectory = userData.getParentFile();
+            if (parentDirectory != null)
+            {
+                parentDirectory.mkdirs();
+            }
 
             PrintWriter writer = new PrintWriter(userData);
 
@@ -68,12 +72,12 @@ public class State
     public static void loadState(Player player) throws FileNotFoundException, IOException
     {
         /* Order of the data is [name, hasSword, hasArmour, enemiesKilled, health, numberOfPotions, coins] */
-        BufferedReader reader = new BufferedReader(new FileReader("users/" + player.getName() + ".txt"));
-
         /* Load saved decrypted player data */
-        String[] data = Cipher.decrypt(reader.readLine()).split(" ");
-
-        reader.close();
+        String[] data;
+        try (BufferedReader reader = new BufferedReader(new FileReader("users/" + player.getName() + ".txt")))
+        {
+            data = Cipher.decrypt(reader.readLine()).split(" ");
+        }
 
         /* Extract the data into local variables from the string array */
         String name = data[0];

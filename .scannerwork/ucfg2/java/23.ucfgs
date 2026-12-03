@@ -1,0 +1,46 @@
+Ò
+(src.swords.MetalSword#%field_initializer$
+src\swords\MetalSword.java ("1*á
+1
+__unknown_file (\
+Z
+ (&
+src.swords.MetalSword"
+	hitpoints"__id* 
+
+__unknown_file (2a
+_
+	 	($+
+src.swords.MetalSword"
+damageIncrease"__id* 
+
+__unknown_file (2
+b
+`
+ ((!
+src.swords.MetalSword"
+name"__id*+
+
+__unknown_file (
+metal sword"
+ (
+implicit returnB
+src.swords.MetalSword‚
+src.swords.MetalSword#<init>()V$
+src\swords\MetalSword.java ("startingBlock*Ž
+startingBlock (q
+o
+ (
+%0"(src.swords.MetalSword#%field_initializer*5
+
+__unknown_file (
+src.swords.MetalSwordc
+a
+ (
+%1"src.swords.Sword#<init>()V*5
+
+__unknown_file (
+src.swords.MetalSword"
+ (
+implicit returnB
+src.swords.MetalSword

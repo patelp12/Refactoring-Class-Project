@@ -22,7 +22,9 @@ public enum CONFIRMATION {
 
 	public static boolean isConfirmation(String value) {
 		for (CONFIRMATION confirmation : CONFIRMATION.values()) {
-			return confirmation.value.equalsIgnoreCase(value);
+			if (confirmation.value.equalsIgnoreCase(value)) {
+				return true;
+			}
 		}
 		return false;
 	}
